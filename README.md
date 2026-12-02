@@ -38,7 +38,7 @@ Each stage has its own numbered rule file. Everything is run by a single `Snakef
 | FastQC | 0.12.1 | Per-sample quality reports |
 | MultiQC | 1.35 | Aggregated quality reports |
 | SPAdes | 3.15 | De novo assembly (isolate mode) |
-| QUAST | — | Assembly quality assessment |
+| QUAST | 5.2.0 | Assembly quality assessment |
 | Prokka | 1.14 | Genome annotation |
 | ABRicate | 1.0 | AMR gene screening |
 | MOB-suite (mob_recon) | 3.1.9 | Plasmid reconstruction and typing |
